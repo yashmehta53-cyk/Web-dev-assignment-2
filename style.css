@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    background: #004aad;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+nav a:hover {
+    color: yellowgreen;
+}
+
+section {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #004aad;
+    margin-bottom: 20px;
+}
+
+.profile-photo {
+    width: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    transition: transform 0.3s;
+}
+.profile-photo:hover {
+    transform: scale(1.1)
+}
+
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #004aad;
+    padding: 10px;
+}
+
+th {
+    background-color: #004aad;
+    color: white;
+}
+
+.project {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    margin: 15px auto;
+    width: 70%;
+    padding: 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.project:hover {
+    background-color: #eef5ff;
+    box-shadow: 0 0 10px #004aad;
+}
+
+form {
+    width: 70%;
+    margin: auto;
+    text-align: left;
+    border: 2px solid #004aad;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #004aad;
+    border-radius: 5px;
+}
+
+button {
+    margin-top: 15px;
+    background-color: #004aad;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #004aad;
+}
+
+footer {
+    background-color: #004aad;
+    text-align: center;
+    padding: 15px;
+}
+
+.back-to-top {
+    color: white;
+    text-decoration: none;
+    background-color: #004aad;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+.back-to-top:hover {
+    background-color: yellowgreen;
+    color: #004aad;
+}
